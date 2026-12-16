@@ -214,7 +214,7 @@ usa una variable `int paso = -100;` que reste. Cuando llegue al mínimo, cambia 
 </details>
 
 **Reto 5 — Nombre con char**: Declara un array de `char` con tu nombre: `char nombre[] = "Juan";`. Muéstralo por Serial con `Serial.println(nombre);`.
-- *Resultado esperado*: tu nombre aparece en el monitor serie.
+- *Resultado esperado*: "Juan" aparece en el monitor serie.
 <details><summary>Pista</summary>
 
 los arrays de `char` se declaran con `[]` y se inicializan con comillas dobles.

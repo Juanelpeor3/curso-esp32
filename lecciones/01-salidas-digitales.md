@@ -162,6 +162,11 @@ necesitas 9 pares de `digitalWrite/delay`. Corto = 200 ms encendido + 200 ms apa
 necesitas un segundo `pinMode` en setup. En loop, cuando un LED está en HIGH, el otro está en LOW.
 
 </details>
+<details><summary>Pista 2</summary>
+
+Si no funciona añade `#include <Arduino.h>` al principio del archivo
+
+</details>
 
 ### Difícil
 
@@ -180,7 +185,11 @@ usa un bucle `for` (lo verás en la lección 04, pero puedes adelantarte): `for 
 en loop, enciende uno, espera, apágalo, enciende el siguiente, espera, apágalo, etc.
 
 </details>
+<details><summary>Pista 2</summary>
 
+Si no funciona añade `#include <Arduino.h>` al principio del archivo
+
+</details>
 ---
 
 ## Mini test
